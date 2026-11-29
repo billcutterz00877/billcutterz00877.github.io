@@ -1,16 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- GigMatch.site — updated sitemap, 23 Nov 2026
+<!-- GigMatch.site — updated sitemap, 28 Nov 2026
      Upload as sitemap.xml (replace the old one) in the site root folder.
-     Change vs old sitemap: Johar Town guide URL added (19 URLs total).
+     Change vs 26 Nov sitemap: security-guard-chahiye-lahore.html added
+     (21 URLs total). Dihadi Calculator (26 Nov) still included — it is
+     still NOT uploaded live, so do NOT submit this sitemap until BOTH
+     dihadi-calculator.html and security-guard-chahiye-lahore.html are
+     uploaded, or Google will report 404s for them.
      All other lastmods kept as they were — only change a lastmod when that
      page's file is actually re-uploaded. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://gigmatch.site/</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://gigmatch.site/app.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gigmatch.site/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://gigmatch.site/app.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gigmatch.site/privacy.html</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://gigmatch.site/mazdoor-chahiye-lahore.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gigmatch.site/mazdoor-chahiye-lahore.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gigmatch.site/painter-dihadi-lahore.html</loc><lastmod>2026-11-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://gigmatch.site/plumber-electrician-lahore.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gigmatch.site/plumber-electrician-lahore.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gigmatch.site/electrician-chahiye-lahore.html</loc><lastmod>2026-11-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gigmatch.site/johar-town-plumber-electrician-painter-lahore.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gigmatch.site/factory-worker-chahiye-lahore.html</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -24,4 +28,6 @@
   <url><loc>https://gigmatch.site/jobs-in-lhr.html</loc><lastmod>2026-11-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gigmatch.site/part-time-night-shift-jobs-lahore.html</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gigmatch.site/office-jobs-in-lahore.html</loc><lastmod>2026-11-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gigmatch.site/dihadi-calculator.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://gigmatch.site/security-guard-chahiye-lahore.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
