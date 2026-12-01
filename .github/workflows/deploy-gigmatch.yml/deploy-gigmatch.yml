@@ -1,0 +1,25 @@
+name: Deploy GigMatch unzip
+
+on:
+  push:
+    paths:
+      - 'gigmatch-deploy.zip'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip deploy package at repo root
+        run: |
+          unzip -o gigmatch-deploy.zip
+          rm -f gigmatch-deploy.zip
+          git config user.name "billcutterz00877"
+          git config user.email "billcutterz00877@gmail.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Deploy GigMatch SEO fixes (22 files)"
+          git push
