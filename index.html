@@ -354,6 +354,13 @@
     .mesh i,.phone-float,.float-card,.badge .dot{animation:none!important}
     .js .reveal{opacity:1;transform:none;transition:none}
   }
+
+/* cookie consent banner */
+#cookie-banner{position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;background:#17102B;border:1px solid rgba(236,72,153,.45);border-radius:14px;padding:12px 14px;display:flex;gap:12px;align-items:center;justify-content:space-between;box-shadow:0 8px 30px rgba(0,0,0,.5);font-size:13.5px;line-height:1.5;color:#EDE9FB}
+#cookie-banner p{margin:0}
+#cookie-banner a{color:#F093C8}
+#cookie-banner button{flex:0 0 auto;background:linear-gradient(120deg,#7C3AED,#EC4899);color:#fff;border:0;border-radius:999px;padding:9px 18px;font-weight:700;cursor:pointer;font-size:13.5px;font-family:inherit}
+@media(max-width:560px){#cookie-banner{flex-direction:column;align-items:flex-start}}
 </style>
 </head>
 <body>
@@ -364,7 +371,7 @@
 <header class="nav">
   <div class="wrap nav-in">
     <a class="logo" href="#top" aria-label="GigMatch PK — home">
-      <img class="logo-mark" alt="GigMatch logo — kaam chahiye app Pakistan" src="/logo.webp" width="1214" height="1270" />
+      <img class="logo-mark" alt="GigMatch logo — kaam chahiye app Pakistan" src="/logo.webp" width="612" height="640" />
       <span class="logo-name"><span class="wm-gig">Gig</span><span class="wm-match">Match</span><small>PK</small></span>
     </a>
     <nav class="nav-links" aria-label="Main">
@@ -393,7 +400,7 @@
         </a>
         <a class="btn btn-ghost" href="#how">Kaise kaam karta hai?</a>
       </div>
-      <div class="store-row"><a class="btn btn-grad" href="gigmatch-app.apk" download>Download APK — Android (5.4 MB)</a></div>
+      <div class="store-row"><a class="btn btn-grad" href="gigmatch-app.apk" download>Download APK — Android</a></div>
       <div class="ticks">
         <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Signup bilkul free</span>
         <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Urdu + English</span>
@@ -410,7 +417,7 @@
               <div class="notch"></div>
               <div class="app-head">
                 <div class="ah-row">
-                  <img class="mini-logo" alt="GigMatch app logo" src="/logo.webp" width="1214" height="1270" /><b><span class="wm-gig">Gig</span><span class="wm-match">Match</span></b>
+                  <img class="mini-logo" alt="GigMatch app logo" src="/logo.webp" width="612" height="640" /><b><span class="wm-gig">Gig</span><span class="wm-match">Match</span></b>
                   <span class="loc">
                     <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
                     Lahore
@@ -609,7 +616,7 @@
         <div>
           <h2>GigMatch App Download Karo — Direct APK</h2>
           <p>Android phone par GigMatch app seedha yahan se download karo — koi store nahi, koi wait nahi. File khol kar install karein, download bilkul free hai.</p>
-          <div class="store-row"><a class="btn btn-grad" href="gigmatch-app.apk" download>Download APK — Android (5.4 MB)</a></div>
+          <div class="store-row"><a class="btn btn-grad" href="gigmatch-app.apk" download>Download APK — Android</a></div>
           <div class="ticks" style="margin-top:22px">
             <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Android ke liye (APK)</span>
             <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Download bilkul free</span>
@@ -689,7 +696,7 @@
     <div class="foot-in">
       <div>
         <a class="logo" href="#top" aria-label="GigMatch PK — home">
-          <img class="foot-mark" alt="GigMatch logo" src="/logo.webp" width="1214" height="1270" />
+          <img class="foot-mark" alt="GigMatch logo" src="/logo.webp" width="612" height="640" />
           <span class="foot-name"><span class="wm-gig">Gig</span><span class="wm-match">Match</span><small>PK</small></span>
         </a>
         <p>Pakistan ka apna rozgar app — kaam chahiye ho ya banda chahiye, qareeb tareen match, seedha WhatsApp par.</p>
@@ -790,5 +797,8 @@
   }
 })();
 </script>
+
+<div id="cookie-banner" style="display:none" role="dialog" aria-label="Cookie consent"><p>GigMatch.site cookies istemal karta hai taake site behtar chale. Tafseel <a href="privacy.html">Privacy Policy</a> mein parhein.</p><button id="cookie-accept" type="button">Accept</button></div>
+<script>(function(){try{if(localStorage.getItem('gigmatch-cookie-consent'))return;var b=document.getElementById('cookie-banner');if(!b)return;b.style.display='flex';var btn=document.getElementById('cookie-accept');if(btn)btn.addEventListener('click',function(){try{localStorage.setItem('gigmatch-cookie-consent','accepted');}catch(e){}b.style.display='none';});}catch(e){}})();</script>
 </body>
 </html>

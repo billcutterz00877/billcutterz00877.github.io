@@ -8,6 +8,7 @@
 - [Download the GigMatch App](https://gigmatch.site/app.html): Download the GigMatch Android app directly (APK). No Play Store needed, free download.
 - [Add a Listing](https://gigmatch.site/add-listing.html): Post a job or list yourself as a worker on GigMatch.
 - [Privacy Policy](https://gigmatch.site/privacy.html): GigMatch privacy policy.
+- [Terms of Service](https://gigmatch.site/terms.html): GigMatch terms of service.
 
 ## Find workers in Lahore
 
